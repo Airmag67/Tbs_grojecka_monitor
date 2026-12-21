@@ -2,7 +2,7 @@
   "pages": {
     "https://www.tbswp.pl/": {
       "status": 200,
-      "hash": "2a081c60cce74dc48751abdb15e484f24480c909d31653abcd34bd47d11f2377"
+      "hash": "d759bfde11549fae54d440e3770b6887fd4bcca4744d8d1122983fb3d6bc451c"
     },
     "https://www.tbswp.pl/node/311": {
       "status": 200,
@@ -10,7 +10,7 @@
     },
     "https://www.tbswp.pl/aktualnosci": {
       "status": 200,
-      "hash": "985386c01911742d54ae554857481286005c42dd36452b568bcbb929d1736239"
+      "hash": "84639e02c1dc4f8413ee1948ffe79e8da9c990f73a7ab62e98f826b896de7231"
     },
     "https://www.tbswp.pl/projekty/projekty_inwestycyjne": {
       "status": 200,
